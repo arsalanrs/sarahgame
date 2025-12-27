@@ -1,0 +1,9 @@
+{
+  "name": "sarahgame",
+  "version": "1.0.0",
+  "description": "Interactive story game for Sarah",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  }
+}
+
